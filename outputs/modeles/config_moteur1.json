@@ -1,0 +1,36 @@
+{
+  "variables_numeriques": [
+    "delai_promis_jours",
+    "delai_limite_expedition_jours",
+    "distance_km",
+    "prix_total",
+    "frais_port_total",
+    "ratio_fret_prix",
+    "poids_total_g",
+    "volume_total_cm3",
+    "nb_articles",
+    "nb_produits",
+    "nb_vendeurs",
+    "nb_mensualites",
+    "nb_moyens_paiement",
+    "meme_etat",
+    "heure_achat"
+  ],
+  "variables_categorielles": [
+    "customer_state",
+    "seller_state",
+    "categorie",
+    "payment_type",
+    "jour_semaine_achat"
+  ],
+  "taux_alerte": 0.12,
+  "seuils": {
+    "Règle métier (distance)": 1167.0087248355624,
+    "Régression logistique": 0.687306101008363,
+    "Random Forest": 0.5587503779279027,
+    "XGBoost": 0.6658903360366821,
+    "MLP (PyTorch)": 0.7289354205131531
+  },
+  "cout_faux_negatif": 10,
+  "cout_faux_positif": 1
+}

@@ -1,0 +1,27 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Données Olist (licence Kaggle, 121 Mo) : à télécharger, voir data/LISEZ-MOI.txt
+data/*
+!data/LISEZ-MOI.txt
+
+# Modèle BERTimbau fine-tuné (436 Mo, au-delà de la limite GitHub de 100 Mo) : régénéré par le notebook 06
+outputs/modeles/bertimbau_moteur2/
+# Jeu préparé du Moteur 1 (23 Mo) : régénéré par le notebook 02
+outputs/moteur1_dataset.csv
+
+# Journal des appels de l'API
+logs/
+
+# Fichiers de travail
+avis_train_a_annoter_ia.csv
+avis_train_a_annoter_ia.numbers
+_sauvegarde_*/
+donnee_preparees/
+donnees_preparees/

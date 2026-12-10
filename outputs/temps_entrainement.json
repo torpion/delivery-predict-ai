@@ -1,0 +1,9 @@
+{
+  "Régression logistique": 0.3,
+  "Random Forest": 2.2,
+  "XGBoost": 2.4,
+  "MLP (PyTorch)": 1.5,
+  "TF-IDF + régression logistique": 0.5,
+  "BiLSTM": 41.4,
+  "BERTimbau fine-tuné": 78.9
+}

@@ -1,0 +1,5 @@
+,Famille,Paramètres,Taille (Mo),Réponse (ms),F1 macro,Entraînement (s),Interprétabilité,Besoin en données
+Règles (mots-clés),Système expert,0,0.001,0.019,0.673,,Élevée,Aucun
+TF-IDF + régression logistique,Sac de mots + linéaire,94848,1.713,0.239,0.674,0.5,Élevée,Modéré
+BiLSTM,Réseau récurrent (DL),947588,3.884,0.302,0.668,41.4,Faible,Élevé
+BERTimbau fine-tuné,Transformer pré-entraîné (DL),108926212,436.408,14.23,0.808,78.9,Faible,Faible
