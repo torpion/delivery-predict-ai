@@ -1,0 +1,46 @@
+{
+  "Règles (mots-clés)": {
+    "F1 macro": 0.6726949165504786,
+    "F1 pondéré": 0.7156853881466579,
+    "Exactitude": 0.7133333333333334,
+    "F1 macro IC bas": 0.5591980655111463,
+    "F1 macro IC haut": 0.7659107169104572
+  },
+  "TF-IDF + régression logistique": {
+    "F1 macro": 0.6740269303597728,
+    "F1 pondéré": 0.7223253617598241,
+    "Exactitude": 0.7133333333333334,
+    "F1 macro IC bas": 0.5643346166384325,
+    "F1 macro IC haut": 0.7608421543966685
+  },
+  "TF-IDF (700 avis relus seuls)": {
+    "F1 macro": 0.6973587223587223,
+    "F1 pondéré": 0.7866819546819547,
+    "Exactitude": 0.7866666666666666,
+    "F1 macro IC bas": 0.5912620086791824,
+    "F1 macro IC haut": 0.7892039052937424
+  },
+  "TF-IDF (avis relus pondérés ×10)": {
+    "F1 macro": 0.6799836661530163,
+    "F1 pondéré": 0.727622218556077,
+    "Exactitude": 0.72,
+    "F1 macro IC bas": 0.5695700808322759,
+    "F1 macro IC haut": 0.7716106425610322
+  },
+  "BiLSTM": {
+    "F1 macro": 0.6683318079707131,
+    "F1 pondéré": 0.6991959619491361,
+    "Exactitude": 0.7,
+    "F1 macro IC bas": 0.5517053891180195,
+    "F1 macro IC haut": 0.7575265107113708
+  },
+  "BERTimbau fine-tuné": {
+    "F1 macro": 0.8075801920317549,
+    "F1 pondéré": 0.8590769423323634,
+    "Exactitude": 0.86,
+    "F1 macro IC bas": 0.6967366806227566,
+    "F1 macro IC haut": 0.8898015678022205,
+    "F1 macro moyen (3 graines)": 0.786,
+    "F1 macro écart-type (3 graines)": 0.04886716689148247
+  }
+}

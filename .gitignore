@@ -13,3 +13,6 @@ __pycache__/
 
 # Jeu préparé du Moteur 1 (23 Mo) : régénéré par le notebook 02
 moteur1-ml/outputs/moteur1_dataset.csv
+
+# Modèle BERTimbau fine-tuné (436 Mo, au-delà de la limite GitHub de 100 Mo) : régénéré par le notebook 06
+moteur2-dl/outputs/modeles/bertimbau_moteur2/
