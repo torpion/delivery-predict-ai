@@ -1,0 +1,15 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Données Olist (licence Kaggle, 121 Mo) : à télécharger, voir data/LISEZ-MOI.txt
+*/data/*
+!*/data/LISEZ-MOI.txt
+
+# Jeu préparé du Moteur 1 (23 Mo) : régénéré par le notebook 02
+moteur1-ml/outputs/moteur1_dataset.csv
