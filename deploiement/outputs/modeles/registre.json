@@ -1,0 +1,152 @@
+[
+  {
+    "version": 1,
+    "date": "2026-12-03T22:03:47",
+    "fichiers": {
+      "preprocess_moteur1.joblib": "dd75d568b92d1f67",
+      "mlp_moteur1.pt": "d5d02b353ddd6ab1",
+      "xgboost_moteur1.json": "4fc1817482497f2d",
+      "logreg_moteur1.joblib": "1336bc81faaf23bf",
+      "random_forest_moteur1.joblib": "016803a49b0c5f64",
+      "config_moteur1.json": "dac46629fcc60e13",
+      "tfidf_moteur2.joblib": "66ad34df4c07e1bd",
+      "bilstm_moteur2.pt": "7d0121907998257f",
+      "bertimbau_moteur2": "d47d9d59e92853b2"
+    },
+    "performances_moteur1": {
+      "Règle métier (distance)": {
+        "PR-AUC": 0.032,
+        "Rappel @12%": 0.138,
+        "Précision @12%": 0.042
+      },
+      "Régression logistique": {
+        "PR-AUC": 0.127,
+        "Rappel @12%": 0.39,
+        "Précision @12%": 0.117
+      },
+      "Random Forest": {
+        "PR-AUC": 0.046,
+        "Rappel @12%": 0.161,
+        "Précision @12%": 0.048
+      },
+      "XGBoost": {
+        "PR-AUC": 0.05,
+        "Rappel @12%": 0.17,
+        "Précision @12%": 0.051
+      },
+      "MLP (PyTorch)": {
+        "PR-AUC": 0.094,
+        "Rappel @12%": 0.304,
+        "Précision @12%": 0.091
+      }
+    },
+    "performances_moteur2": {
+      "Règles (mots-clés)": 0.673,
+      "TF-IDF + régression logistique": 0.674,
+      "TF-IDF (700 avis relus seuls)": 0.697,
+      "TF-IDF (avis relus pondérés ×10)": 0.68,
+      "BiLSTM": 0.668,
+      "BERTimbau fine-tuné": 0.808
+    }
+  },
+  {
+    "version": 2,
+    "date": "2026-12-06T18:46:53",
+    "fichiers": {
+      "preprocess_moteur1.joblib": "dd75d568b92d1f67",
+      "mlp_moteur1.pt": "d5d02b353ddd6ab1",
+      "xgboost_moteur1.json": "4fc1817482497f2d",
+      "logreg_moteur1.joblib": "1336bc81faaf23bf",
+      "random_forest_moteur1.joblib": "016803a49b0c5f64",
+      "config_moteur1.json": "dac46629fcc60e13",
+      "tfidf_moteur2.joblib": "66ad34df4c07e1bd",
+      "bilstm_moteur2.pt": "7d0121907998257f",
+      "bertimbau_moteur2": "d47d9d59e92853b2"
+    },
+    "performances_moteur1": {
+      "Règle métier (distance)": {
+        "PR-AUC": 0.032,
+        "Rappel @12%": 0.138,
+        "Précision @12%": 0.042
+      },
+      "Régression logistique": {
+        "PR-AUC": 0.127,
+        "Rappel @12%": 0.39,
+        "Précision @12%": 0.117
+      },
+      "Random Forest": {
+        "PR-AUC": 0.046,
+        "Rappel @12%": 0.161,
+        "Précision @12%": 0.048
+      },
+      "XGBoost": {
+        "PR-AUC": 0.05,
+        "Rappel @12%": 0.17,
+        "Précision @12%": 0.051
+      },
+      "MLP (PyTorch)": {
+        "PR-AUC": 0.094,
+        "Rappel @12%": 0.304,
+        "Précision @12%": 0.091
+      }
+    },
+    "performances_moteur2": {
+      "Règles (mots-clés)": 0.673,
+      "TF-IDF + régression logistique": 0.674,
+      "TF-IDF (700 avis relus seuls)": 0.697,
+      "TF-IDF (avis relus pondérés ×10)": 0.68,
+      "BiLSTM": 0.668,
+      "BERTimbau fine-tuné": 0.808
+    }
+  },
+  {
+    "version": 3,
+    "date": "2026-12-10T19:54:48",
+    "fichiers": {
+      "preprocess_moteur1.joblib": "dd75d568b92d1f67",
+      "mlp_moteur1.pt": "d5d02b353ddd6ab1",
+      "xgboost_moteur1.json": "4fc1817482497f2d",
+      "logreg_moteur1.joblib": "1336bc81faaf23bf",
+      "random_forest_moteur1.joblib": "016803a49b0c5f64",
+      "config_moteur1.json": "dac46629fcc60e13",
+      "tfidf_moteur2.joblib": "66ad34df4c07e1bd",
+      "bilstm_moteur2.pt": "7d0121907998257f",
+      "bertimbau_moteur2": "d47d9d59e92853b2"
+    },
+    "performances_moteur1": {
+      "Règle métier (distance)": {
+        "PR-AUC": 0.032,
+        "Rappel @12%": 0.138,
+        "Précision @12%": 0.042
+      },
+      "Régression logistique": {
+        "PR-AUC": 0.127,
+        "Rappel @12%": 0.39,
+        "Précision @12%": 0.117
+      },
+      "Random Forest": {
+        "PR-AUC": 0.046,
+        "Rappel @12%": 0.161,
+        "Précision @12%": 0.048
+      },
+      "XGBoost": {
+        "PR-AUC": 0.05,
+        "Rappel @12%": 0.17,
+        "Précision @12%": 0.051
+      },
+      "MLP (PyTorch)": {
+        "PR-AUC": 0.094,
+        "Rappel @12%": 0.304,
+        "Précision @12%": 0.091
+      }
+    },
+    "performances_moteur2": {
+      "Règles (mots-clés)": 0.673,
+      "TF-IDF + régression logistique": 0.674,
+      "TF-IDF (700 avis relus seuls)": 0.697,
+      "TF-IDF (avis relus pondérés ×10)": 0.68,
+      "BiLSTM": 0.668,
+      "BERTimbau fine-tuné": 0.808
+    }
+  }
+]

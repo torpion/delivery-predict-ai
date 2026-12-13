@@ -1,0 +1,5 @@
+{
+  "TF-IDF + régression logistique": 0.5,
+  "BiLSTM": 41.4,
+  "BERTimbau fine-tuné": 78.9
+}

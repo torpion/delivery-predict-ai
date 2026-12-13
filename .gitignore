@@ -16,3 +16,6 @@ moteur1-ml/outputs/moteur1_dataset.csv
 
 # Modèle BERTimbau fine-tuné (436 Mo, au-delà de la limite GitHub de 100 Mo) : régénéré par le notebook 06
 moteur2-dl/outputs/modeles/bertimbau_moteur2/
+
+# Journal des appels de l API
+deploiement/logs/

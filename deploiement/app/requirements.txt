@@ -1,0 +1,13 @@
+# Dépendances de l'application (API + interface)
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.35
+requests>=2.31
+httpx>=0.27          # pour tester l'API depuis le notebook 07
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+torch>=2.1
+transformers>=4.40
+xgboost>=2.0

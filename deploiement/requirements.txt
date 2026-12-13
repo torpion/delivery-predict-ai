@@ -1,0 +1,4 @@
+# Installation : pip install -r requirements.txt
+-r app/requirements.txt
+matplotlib>=3.7       # notebook 08
+jupyter
